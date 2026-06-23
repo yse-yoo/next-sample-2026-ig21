@@ -1,5 +1,5 @@
 export default function Home() {
-  const name = "YSE";
+  const name: string = 'Next.js';
 
   return (
     <div>
